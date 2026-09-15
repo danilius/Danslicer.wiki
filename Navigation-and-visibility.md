@@ -43,6 +43,4 @@ The vertical range control in Support mode clips geometry to a height interval. 
 
 **Hover waterline** draws the layer line at the height beneath the cursor across the model. It is useful when choosing a contour or comparing nearby contacts.
 
-![Example of a capped horizontal cut in the renderer](https://raw.githubusercontent.com/wiki/danilius/Danslicer/images/viewport.png)
-
 See [Preferences](https://github.com/danilius/Danslicer/wiki/Preferences) for shading, overhang tint, wireframe, shadows, and renderer choices.
